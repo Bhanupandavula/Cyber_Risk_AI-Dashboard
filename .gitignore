@@ -44,6 +44,11 @@ desktop.ini
 *.swp
 *.swo
 
+# ── Local-only scripts & assets ───────────────────────────────────────
+src/make_linkedin_images.py
+screenshots/
+Project Script/
+
 # ── Secrets / env ─────────────────────────────────────────────────────
 .env
 .env.*
