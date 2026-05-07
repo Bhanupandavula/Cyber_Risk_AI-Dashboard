@@ -46,6 +46,7 @@ desktop.ini
 
 # ── Local-only scripts & assets ───────────────────────────────────────
 src/make_linkedin_images.py
+src/make_script_doc.py
 screenshots/
 Project Script/
 
